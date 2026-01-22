@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\AppData\\Local\\Temp\\Rar$DRa32920.9437.rartemp\\Majestic\\template\\pages\\forms\\basic_elements.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|c:\\users\\hp\\onedrive\\desktop\\task55\\proniaapp - k\u00F6\u00E7\u00FCr\\proniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D7F9E8-0E8E-481F-96B0-2913CC38DA97}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "basic_elements.html",
+              "DocumentMoniker": "C:\\Users\\HP\\AppData\\Local\\Temp\\Rar$DRa32920.9437.rartemp\\Majestic\\template\\pages\\forms\\basic_elements.html",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\Rar$DRa32920.9437.rartemp\\Majestic\\template\\pages\\forms\\basic_elements.html",
+              "ToolTip": "C:\\Users\\HP\\AppData\\Local\\Temp\\Rar$DRa32920.9437.rartemp\\Majestic\\template\\pages\\forms\\basic_elements.html",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\Rar$DRa32920.9437.rartemp\\Majestic\\template\\pages\\forms\\basic_elements.html",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-04T14:12:38.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "ProniaApp\\Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:45:28.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Utilities\\Extensions\\Validator.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Utilities\\Extensions\\Validator.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Utilities\\Extensions\\Validator.cs",
+              "RelativeToolTip": "ProniaApp\\Utilities\\Extensions\\Validator.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T09:12:44.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Slide.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Models\\Slide.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Models\\Slide.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Models\\Slide.cs",
+              "RelativeToolTip": "ProniaApp\\Models\\Slide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T19:01:23.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T18:49:56.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T08:04:51.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SlideController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T08:02:42.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Program.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\task55\\ProniaApp - K\u00F6\u00E7\u00FCr\\ProniaApp\\Program.cs",
+              "RelativeToolTip": "ProniaApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T12:28:19.624Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
